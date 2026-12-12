@@ -1,5 +1,10 @@
 # Edusync Teacher App
 
+[![Android CI](https://github.com/saad-aboulhoda/edusync-teacher-android-app/actions/workflows/ci.yml/badge.svg)](https://github.com/saad-aboulhoda/edusync-teacher-android-app/actions/workflows/ci.yml)
+![Kotlin](https://img.shields.io/badge/Kotlin-MVVM-7F52FF)
+
+> Built during my internship at ECIG (Rabat, 2024), as part of the EduSync school platform: a shared REST API, an admin web portal and two native Android apps (students and teachers).
+
 The **Edusync Teacher App** is an Android application designed to simplify classroom management for educators. With tools for assignment creation, grading, and communication, it helps teachers manage their responsibilities efficiently.
 
 ## Features
@@ -11,7 +16,7 @@ The **Edusync Teacher App** is an Android application designed to simplify class
 
 ## Technologies Used
 
-- **Language**: Java/Kotlin
+- **Language**: Kotlin
 - **Architecture**: MVVM (Model-View-ViewModel)
 - **UI**: Material Design components
 - **Backend**: REST API
@@ -20,7 +25,7 @@ The **Edusync Teacher App** is an Android application designed to simplify class
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/n1akai/edusync-teacher-android-app.git
+   git clone https://github.com/saad-aboulhoda/edusync-teacher-android-app.git
 2. Open the project in Android Studio.
 3. Build and run on an Android emulator or physical device.
 
